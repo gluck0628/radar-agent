@@ -1,0 +1,1 @@
+{"name":"radar-agent","version":"0.1.0","description":"Opportunity & quota radar agent for Fly.io Hack-mas 2026: scan, approve, execute via GitHub + Box connectors, verify, audit.","license":"MIT","main":"src/server.js","scripts":{"start":"node src/server.js","test":"node test/run.js"},"engines":{"node":">=18"}}
