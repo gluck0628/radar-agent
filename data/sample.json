@@ -1,0 +1,63 @@
+{
+ "competitions": [
+  {
+   "aiAllowed": true,
+   "deadline": "2027-01-02T08:00:00Z",
+   "detail": "Personal agent on a Sprite + at least one connector. Grand $2,500, Box partner $1,500.",
+   "free": true,
+   "kind": "competition",
+   "prizeUsd": 2500,
+   "source": "fly.io",
+   "title": "Fly.io Hack-mas 2026 (this contest)",
+   "url": "https://fly.io/hackmas/"
+  },
+  {
+   "aiAllowed": true,
+   "deadline": "2027-02-15T00:00:00Z",
+   "detail": "Example track prize $500 USDC (sample row).",
+   "free": true,
+   "kind": "competition",
+   "prizeUsd": 500,
+   "source": "CoinStats",
+   "title": "CoinStats API Hackathon — AI & MCP Agents",
+   "url": ""
+  },
+  {
+   "aiAllowed": true,
+   "deadline": "2027-01-10T00:00:00Z",
+   "detail": "Entry fee — hard filter must skip this.",
+   "free": false,
+   "kind": "competition",
+   "prizeUsd": 10000,
+   "source": "example",
+   "title": "Paid-entry contest (should be filtered)",
+   "url": ""
+  }
+ ],
+ "deadlines": [
+  {
+   "aiAllowed": true,
+   "deadline": "2027-01-02T08:00:00Z",
+   "detail": "Code link + demo + 1-2 sentences; post demo tagging @flydotio (owner confirms copy).",
+   "free": true,
+   "kind": "deadline",
+   "prizeUsd": 0,
+   "source": "owner ledger (sample)",
+   "title": "Hack-mas submission + X demo post",
+   "url": "https://fly.io/hackmas/"
+  }
+ ],
+ "quotas": [
+  {
+   "aiAllowed": true,
+   "deadline": "2027-01-08T00:00:00Z",
+   "detail": "Example: gifted API tokens expiring — burn on real batch tasks only.",
+   "free": true,
+   "kind": "quota",
+   "prizeUsd": 0,
+   "source": "owner ledger (sample)",
+   "title": "Gifted API tokens batch expiring (sample)",
+   "url": ""
+  }
+ ]
+}
