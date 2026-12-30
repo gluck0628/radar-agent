@@ -1,5 +1,16 @@
 # Radar Agent — Fly.io Hack-mas 2026
 
+## Demo (88 seconds, self-contained)
+
+**[Watch the demo video](demo/radar-agent-demo-v2.mp4)** — no live link
+needed. It shows the full loop: live Devpost scan (25 packs = 20 live +
+5 labeled sample/manual) → wrong-token approval rejected and audited →
+token+hash approval → GitHub issue + Box archive (execution steps recorded
+with a labeled mock connector) → field-level read-back `verified` → audit
+trail. The closing evidence frames are from the real Sprite run:
+cloud-pasture tracking issues #1/#2 (early) and #3 (in-window), Box file
+sha1s, health LIVE.
+
 A personal **strategy agent with an approval gate** that lives on a Fly.io
 Sprite. It scans three kinds of signals — new free competitions (live Devpost
 feed), expiring free quotas and key dates for contests already entered
